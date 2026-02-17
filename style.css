@@ -1,0 +1,30 @@
+body { margin: 0; overflow: hidden; background: #000; font-family: 'Arial', sans-serif; }
+canvas { display: block; }
+
+/* Lớp phủ yêu cầu click */
+#click-to-play {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9); z-index: 5000;
+    display: flex; justify-content: center; align-items: center;
+    cursor: pointer;
+}
+.start-msg {
+    color: white; font-size: 2rem; font-weight: bold;
+    border: 2px solid white; padding: 20px; border-radius: 10px;
+    animation: pulse 1.5s infinite;
+}
+@keyframes pulse { 0% { opacity: 0.5; } 50% { opacity: 1; } 100% { opacity: 0.5; } }
+
+#countdown {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    color: #fff; font-size: 15rem; font-weight: bold; z-index: 2000;
+}
+
+#final-board {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    text-align: center; width: 80%; padding: 30px; border: 5px double #ff0000;
+    background: rgba(0, 0, 0, 0.9); box-shadow: 0 0 30px #ff0000;
+    display: none; z-index: 1000;
+}
+#board-title { color: #ff0000; font-size: 4rem; margin: 0; text-shadow: 0 0 20px #ff0000; }
+#board-desc { color: #fff; font-size: 1.5rem; margin-top: 20px; }
